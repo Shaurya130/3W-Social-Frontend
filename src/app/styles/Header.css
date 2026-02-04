@@ -1,0 +1,116 @@
+.header {
+  background: #1a1f35;
+  border-bottom: 1px solid #2d3548;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 20px;
+}
+
+.header-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo h1 {
+  font-size: 24px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 4px 0;
+}
+
+.header-logo p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.header-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #d1d5db;
+}
+
+.header-stat-icon {
+  color: #6b7280;
+}
+
+.header-divider {
+  color: #374151;
+}
+
+.header-logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.header-logout:hover {
+  background: #0f1420;
+  color: #ef4444;
+}
+
+.header-mobile-stats {
+  display: none;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.header-mobile-stats span {
+  margin: 0 8px;
+}
+
+@media (max-width: 640px) {
+  .header-stats {
+    display: none;
+  }
+
+  .header-mobile-stats {
+    display: block;
+  }
+
+  .header-logout span {
+    display: none;
+  }
+
+  .header-logo h1 {
+    font-size: 20px;
+  }
+
+  .header-logo p {
+    font-size: 12px;
+  }
+}
