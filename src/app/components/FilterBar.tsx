@@ -16,11 +16,6 @@ export function FilterBar({ searchQuery, onSearchChange, activeFilter, onFilterC
   const handleSearchChange = useCallback(async (value: string) => {
     setSearchLoading(true);
     
-    // TODO: Replace with actual API search call
-    // const response = await fetch(`/api/posts/search?q=${encodeURIComponent(value)}&filter=${activeFilter}`);
-    // const results = await response.json();
-    // onSearchChange(value, results);
-    
     // Simulate API delay
     await new Promise(resolve => setTimeout(resolve, 300));
     onSearchChange(value);
@@ -28,10 +23,6 @@ export function FilterBar({ searchQuery, onSearchChange, activeFilter, onFilterC
   }, [activeFilter, onSearchChange]);
 
   const handleFilterChange = async (filter: string) => {
-    // TODO: Replace with actual API call to fetch filtered posts
-    // const response = await fetch(`/api/posts?filter=${filter}&search=${searchQuery}`);
-    // const posts = await response.json();
-    // onFilterChange(filter, posts);
     
     onFilterChange(filter);
   };
