@@ -198,7 +198,7 @@ export function Post({ post, currentUserId, currentUsername, onLike, onComment, 
         return;
       }
       
-      const response = await fetch(`${import.meta.env.VITE_BACKEND_URL || 'http://localhost:5001/api/v1'}/posts/${post.id}/share`, {
+      const response = await fetch(`${import.meta.env.VITE_BACKEND_URL || 'http://localhost:5001/api/v1'}/posts/${post.id}/toggle-share`, {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
