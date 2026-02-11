@@ -25,6 +25,8 @@ export function Login({ onLogin, onSwitchToSignup }: LoginProps) {
     }
 
     try {
+      console.log(import.meta.env.VITE_BACKEND_URL);
+      
       const response = await fetch(`${import.meta.env.VITE_BACKEND_URL || 'http://localhost:5001/api/v1'}/users/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
